@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Квест</title>
+    <meta name="description" content="Описание хоррор-квеста, свободные даты и время, бронирование.">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="image/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Marck+Script&family=Forum&family=Oswald:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <div class="wrap header-in">
+        <a href="index.html" class="brand" aria-label="DeadLock, на главную">
+            <img src="image/logo.png" alt="" width="64" height="64">
+        </a>
+        <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+        <nav class="nav" id="nav">
+            <a href="index.html#catalog">Квесты</a>
+            <a href="index.html#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#" class="nav-cta" id="auth">Предъявить талон</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<div class="wrap">
+    <div class="q-top">
+        <a href="index.html#catalog" class="btn" id="q-close">✕ Закрыть</a>
+        <button class="fav" id="q-fav" type="button" aria-label="В избранное" aria-pressed="false">🔖</button>
+    </div>
+    <div class="q-grid">
+        <div>
+            <div class="gallery">
+                <div class="g-main">
+                    <button class="g-arrow g-prev" id="g-prev" type="button" aria-label="Назад">‹</button>
+                    <img id="g-img" src="" alt="" width="1100" height="733">
+                    <button class="g-arrow g-next" id="g-next" type="button" aria-label="Вперёд">›</button>
+                </div>
+                <div class="g-thumbs" id="g-thumbs"></div>
+            </div>
+            <div class="tags" id="q-tags"></div>
+            <p class="q-small">Игроков: от 3 до 10. Игра длится 2 часа.</p>
+
+            <div id="reviews"></div>
+            <form class="rev-form" id="rev-form">
+                <h3>Напишите ваш отзыв:</h3>
+                <textarea id="rev-text" maxlength="600" aria-label="Текст отзыва"></textarea>
+                <button class="btn btn-fill" type="submit">Отправить</button>
+                <p class="status" id="rev-status"></p>
+            </form>
+        </div>
+        <div class="q-info">
+            <h1 id="q-title"></h1>
+            <p class="q-text" id="q-text"></p>
+            <h2>Даты</h2>
+            <div class="chips" id="q-dates"></div>
+            <h2>Время</h2>
+            <div class="chips" id="q-times"></div>
+            <p class="status" id="q-status"></p>
+            <div class="q-go"><button class="btn" id="q-book" type="button">Забронировать</button></div>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="wrap footer-in">
+        <div>
+            <h3>Навигация:</h3>
+            <ul>
+                <li><a href="index.html#catalog">Квесты</a></li>
+                <li><a href="index.html#about">О нас</a></li>
+                <li><a href="index.html#booking">Бронь квеста</a></li>
+                <li><a href="index.html#about">Правила и безопасность</a></li>
+                <li><a href="cabinet.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Контакты:</h3>
+            <p>📍 г. Барнаул, Комсомольский проспект, 100 (Алтайский край)</p>
+            <p>📞 Телефон: +7 (3852) 67-67-67</p>
+            <p>✉️ Email: info@deadlock-barnaul.ru</p>
+            <p>🕒 Время работы: Вт–Вс с 10:00 до 03:00. Понедельник — выходной.</p>
+        </div>
+        <div>
+            <h3>Мы в сети:</h3>
+            <p><a href="#">Telegram</a> | <a href="#">VK</a> | <a href="#">WhatsApp</a> | <a href="#">Instagram</a></p>
+        </div>
+    </div>
+    <p class="copy">© 2026 Студия квестов «Дедлок». Все права защищены.</p>
+</footer>
+
+<script src="quests.js"></script>
+<script src="script.js"></script>
+<script src="quest.js"></script>
+</body>
+</html>

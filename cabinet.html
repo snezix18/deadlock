@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет</title>
+    <meta name="description" content="Брони, история посещений, избранные квесты и купоны.">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="image/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Marck+Script&family=Forum&family=Oswald:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <div class="wrap header-in">
+        <a href="index.html" class="brand" aria-label="DeadLock, на главную">
+            <img src="image/logo.png" alt="" width="64" height="64">
+        </a>
+        <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+        <nav class="nav" id="nav">
+            <a href="index.html#catalog">Квесты</a>
+            <a href="index.html#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#" class="nav-cta" id="auth">Предъявить талон</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<div class="wrap cab">
+    <h1 id="cab-title">Личный кабинет</h1>
+    <div id="cab-body"></div>
+</div>
+
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="wrap footer-in">
+        <div>
+            <h3>Навигация:</h3>
+            <ul>
+                <li><a href="index.html#catalog">Квесты</a></li>
+                <li><a href="index.html#about">О нас</a></li>
+                <li><a href="index.html#booking">Бронь квеста</a></li>
+                <li><a href="index.html#about">Правила и безопасность</a></li>
+                <li><a href="cabinet.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Контакты:</h3>
+            <p>📍 г. Барнаул, Комсомольский проспект, 100 (Алтайский край)</p>
+            <p>📞 Телефон: +7 (3852) 67-67-67</p>
+            <p>✉️ Email: info@deadlock-barnaul.ru</p>
+            <p>🕒 Время работы: Вт–Вс с 10:00 до 03:00. Понедельник — выходной.</p>
+        </div>
+        <div>
+            <h3>Мы в сети:</h3>
+            <p><a href="#">Telegram</a> | <a href="#">VK</a> | <a href="#">WhatsApp</a> | <a href="#">Instagram</a></p>
+        </div>
+    </div>
+    <p class="copy">© 2026 Студия квестов «Дедлок». Все права защищены.</p>
+</footer>
+
+<script src="quests.js"></script>
+<script src="script.js"></script>
+<script src="cabinet.js"></script>
+</body>
+</html>

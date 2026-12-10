@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeadLock</title>
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="image/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Marck+Script&family=Forum&family=Oswald:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="top">
+    <div class="wrap header-in">
+        <a href="index.html" class="brand" aria-label="DeadLock, на главную">
+            <img src="image/logo.png" alt="" width="64" height="64">
+        </a>
+        <button class="burger" id="burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+        <nav class="nav" id="nav">
+            <a href="index.html#catalog">Квесты</a>
+            <a href="index.html#about">О нас</a>
+            <a href="#contacts">Контакты</a>
+            <a href="#" class="nav-cta" id="auth">Предъявить талон</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+<section class="doors" aria-label="Двери квестов">
+    <div class="doors-row" id="doors"></div>
+    <p class="doors-tip" id="doors-tip">Наведите на дверь, чтобы узнать, что за ней. Нажмите, чтобы войти.</p>
+</section>
+
+<section class="catalog" id="catalog">
+    <div class="wrap">
+        <h2>Наши квесты</h2>
+        <div class="cards" id="cards"></div>
+    </div>
+</section>
+
+<section class="wrap" id="about">
+    <div class="about">
+        <div>
+            <h2>О компании</h2>
+            <p>DeadLock («Тупик») — студия <span class="hot">только страшных</span> квестов в подвале. Приватные независимые сюжеты, у каждого своя история и свой финал.</p>
+            <h3>Чем мы отличаемся</h3>
+            <ul>
+                <li>Живые актёры: минимум <span class="hot">трое</span> на каждый квест.</li>
+                <li><span class="hot">Два часа</span> игры вместо привычного часа.</li>
+                <li>Большие локации.</li>
+            </ul>
+            <h3>Правила и безопасность</h3>
+            <ul>
+                <li>Контакт с актёрами только <span class="hot">по обоюдному согласию</span>.</li>
+                <li><span class="hot">Возраст проверяем</span> по паспорту на входе.</li>
+            </ul>
+        </div>
+        <div>
+            <div class="map" id="map"><iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Ac570f67aa5476d75d21d7364a812cc12bc10b5d8c69eb8a4b8cb2409c5dbd9ab&amp;source=constructor" width="500" height="400" frameborder="0"></iframe></div>
+            <p class="map-note">Алтайский край, Барнаул, Комсомольский проспект, 100.<br>График: Вт–Вс. Понедельник — выходной.<br>Время: 10:00 – 03:00</p>
+        </div>
+    </div>
+</section>
+
+<section class="wrap" id="booking">
+    <div class="book">
+        <div>
+            <h2>Бронь квеста</h2>
+            <p class="book-sub">Мы перезвоним и согласуем детали.</p>
+            <ul>
+                <li>Бронь считается подтверждённой только <span class="hot">после звонка</span> нашего администратора.</li>
+                <li>Ночные сеансы (после 22:00): <span class="hot">+1000 ₽</span>.</li>
+                <li>Не забудьте <span class="hot">паспорт</span> на квесты 18+ для подтверждения возраста.</li>
+                <li>Отмена брони менее чем за <span class="hot">12 часов</span> — предоплата <span class="hot">не</span> возвращается.</li>
+            </ul>
+        </div>
+        <div id="book-form"></div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer" id="contacts">
+    <div class="wrap footer-in">
+        <div>
+            <h3>Навигация:</h3>
+            <ul>
+                <li><a href="index.html#catalog">Квесты</a></li>
+                <li><a href="index.html#about">О нас</a></li>
+                <li><a href="index.html#booking">Бронь квеста</a></li>
+                <li><a href="index.html#about">Правила и безопасность</a></li>
+                <li><a href="cabinet.html">Личный кабинет</a></li>
+            </ul>
+        </div>
+        <div>
+            <h3>Контакты:</h3>
+            <p>📍 г. Барнаул, Комсомольский проспект, 100 (Алтайский край)</p>
+            <p>📞 Телефон: +7 (3852) 67-67-67</p>
+            <p>✉️ Email: info@deadlock-barnaul.ru</p>
+            <p>🕒 Время работы: Вт–Вс с 10:00 до 03:00. Понедельник — выходной.</p>
+        </div>
+        <div>
+            <h3>Мы в сети:</h3>
+            <p><a href="#">Telegram</a> | <a href="#">VK</a> | <a href="#">WhatsApp</a> | <a href="#">Instagram</a></p>
+        </div>
+    </div>
+    <p class="copy">© 2026 Студия квестов «Дедлок». Все права защищены.</p>
+</footer>
+
+<script src="quests.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
